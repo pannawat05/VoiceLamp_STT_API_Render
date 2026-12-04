@@ -7,7 +7,7 @@ services:
       - key: API_TOKEN
         generateValue: true
       - key: MODEL_SIZE
-        value: small
+        value: tiny
       - key: LANGUAGE
         value: th
       - key: MAX_AUDIO_BYTES
